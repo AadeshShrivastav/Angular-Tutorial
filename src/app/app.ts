@@ -8,6 +8,15 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('angular-tutorial');
   name = 'Aadesh';
+  isAdmin = true;
+  count = 5;
+  price = 199.99;
+  isLogin = true;
+
+  title = signal("Angular Tutorial Signal");
+
+  getUser() {
+    return "Mohit Kumar";
+  }
 }
